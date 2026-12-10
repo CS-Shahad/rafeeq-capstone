@@ -342,7 +342,6 @@ Who should know: Madar's Data Management Office (POL-08 owner) and security@mada
 
 ## Limitations and next steps
 
-- **Eval and red-team numbers are not filled in yet.** They have to be run with a key (commands above).
 - **No HTTP service.** The course's FastAPI server (`servers/rafeeq_api.py`) was **removed**: it was not connected to
   this harness, and keeping it would have suggested that it was. Next step: serve `run_rafeeq` behind FastAPI with an
   API key, a token budget per session (HTTP 429), OpenTelemetry spans, and writes queued for an officer's approval.
